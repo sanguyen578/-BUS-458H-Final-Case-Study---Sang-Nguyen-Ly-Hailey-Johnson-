@@ -42,12 +42,12 @@ with col2:
         ["Debt Conslidation", "Cover an Unexpected Cost", "Credit Card Refinancing",
          "Major Purchase", "Home Improvement", "Other"],
     )
-    emp_status = st.selectbox("Employment status", ["full_time", "part_time", "unemployed"])
+    emp_status = st.selectbox("Employment status", ["Full Time", "Part Time", "Unemployed"])
     emp_sector = st.selectbox(
         "Employment sector",
-        ["information_technology", "health_care", "real_estate", "financials",
-         "consumer_staples", "industrials", "materials", "communication_services",
-         "energy", "utilities", "consumer_discretionary", "Unknown"],
+        ["Information Technology", "Healthcare", "Real Estate", "Financials",
+         "Consumer Staples", "Industrials", "Materials", "Communication Services",
+         "Energy", "Utilities", "Consumer Discretionary", "Unknown"],
     )
     bankrupt = st.radio("Ever bankrupt or foreclosed?", ["No", "Yes"], horizontal=True)
 
