@@ -39,8 +39,8 @@ with col1:
 with col2:
     reason = st.selectbox(
         "Loan reason",
-        ["debt_conslidation", "cover_an_unexpected_cost", "credit_card_refinancing",
-         "major_purchase", "home_improvement", "other"],
+        ["Debt Conslidation", "Cover an Unexpected Cost", "Credit Card Refinancing",
+         "Major Purchase", "Home Improvement", "Other"],
     )
     emp_status = st.selectbox("Employment status", ["full_time", "part_time", "unemployed"])
     emp_sector = st.selectbox(
